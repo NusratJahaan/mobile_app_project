@@ -28,32 +28,6 @@ This app allows users to:
 * Mongoose
 * bcryptjs
 
-## 📂 Project Structure
-
-GreenLeaf/
-│
-├── backend/
-│   ├── models/
-│   │   └── User.js
-│   ├── routes/
-│   │   └── auth.routes.js
-│   ├── index.js
-│   └── .env
-│
-├── frontend/
-│   ├── App.js
-│   ├── screens/
-│   │   ├── LoginScreen.js
-│   │   ├── RegisterScreen.js
-│   │   ├── HomeScreen.js
-│   │   ├── PlantDetails.js
-│   │   ├── Cart.js
-│   │   └── Checkout.js
-│   └── app.json
-│
-└── README.md
-
-
 ## ⚙️ Installation & Setup
 
 ### Clone the Repository
@@ -68,6 +42,7 @@ npm install
 Create a `.env` file:
 
 PORT=5000
+
 MONGO_URI=your_mongodb_connection_string
 
 Start backend:
